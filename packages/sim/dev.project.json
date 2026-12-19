@@ -1,0 +1,69 @@
+{
+	"name": "TrussSimDev",
+	"tree": {
+		"$className": "DataModel",
+		"Workspace": {
+			"$className": "Workspace",
+			"$properties": {
+				"AuthorityMode": "Server"
+			},
+			"Baseplate": {
+				"$className": "Part",
+				"$properties": {
+					"Anchored": true,
+					"Size": [128, 4, 128],
+					"Position": [0, -2, 0]
+				}
+			},
+			"SpawnLocation": {
+				"$className": "SpawnLocation",
+				"$properties": {
+					"Anchored": true,
+					"Size": [8, 1, 8],
+					"Position": [0, 0.5, 16]
+				}
+			},
+			"SimDummy": {
+				"$className": "Part",
+				"$properties": {
+					"Anchored": true,
+					"Size": [4, 4, 4],
+					"Position": [0, 2, 0]
+				}
+			}
+		},
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			".config": {
+				"$path": "dev/config.luau"
+			},
+			"Truss": {
+				"$path": "../core/src"
+			},
+			"TrussSim": {
+				"$path": "src"
+			}
+		},
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			".config": {
+				"$path": "dev/config.luau"
+			},
+			"SimDevServer": {
+				"$path": "dev/Server.server.luau"
+			}
+		},
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				".config": {
+					"$path": "dev/config.luau"
+				},
+				"SimDevClient": {
+					"$path": "dev/Client.client.luau"
+				}
+			}
+		}
+	}
+}

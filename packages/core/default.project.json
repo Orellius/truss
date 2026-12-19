@@ -1,0 +1,6 @@
+{
+	"name": "Truss",
+	"tree": {
+		"$path": "src"
+	}
+}

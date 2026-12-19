@@ -1,0 +1,15 @@
+[package]
+name = "orellius/truss-test"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "Deterministic testing harnesses and fuzzing helpers for truss."
+license = "MPL-2.0"
+exclude = ["**"]
+include = ["src", "src/**", "default.project.json", "wally.toml"]
+
+# Downstream consumers outside this repo require a `.luaurc` `@truss` alias
+# pointing to the installed `truss` source directory until Wally supports
+# directory-level require-by-string aliases. Add `Truss = "orellius/truss@0.1.0"`
+# here when publishing both packages.
+[dependencies]

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>truss icon (light)</title>
+  <defs>
+    <linearGradient id="icl-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="icl-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5AA2FF"/>
+      <stop offset="100%" stop-color="#1E60D5"/>
+    </linearGradient>
+    <clipPath id="icl-sq">
+      <rect x="114" y="114" width="284" height="284" rx="14"/>
+    </clipPath>
+    <mask id="icl-frame-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="184" y="184" width="144" height="144" rx="18" fill="#000000"/>
+    </mask>
+    <mask id="icl-hub-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="234" y="234" width="44" height="44" rx="5" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#icl-bg)"/>
+  <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="#CBD5E1" stroke-width="4"/>
+  <g transform="rotate(-12 256 256)">
+    <g mask="url(#icl-frame-mask)">
+      <g clip-path="url(#icl-sq)" stroke="#8093AC" stroke-width="26" stroke-linecap="butt">
+        <line x1="114" y1="114" x2="398" y2="398"/>
+        <line x1="398" y1="114" x2="114" y2="398"/>
+      </g>
+      <rect x="114" y="114" width="284" height="284" rx="14" fill="none" stroke="#0F172A" stroke-width="34"/>
+    </g>
+    <rect x="200" y="200" width="112" height="112" rx="12" fill="url(#icl-acc)" mask="url(#icl-hub-mask)"/>
+  </g>
+</svg>

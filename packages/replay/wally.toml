@@ -1,0 +1,11 @@
+[package]
+name = "orellius/truss-replay"
+version = "0.3.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "Deterministic binary tape recorder, rollback diff Probe, and offline replay/shrink runner for truss."
+license = "MPL-2.0"
+exclude = ["**"]
+include = ["src", "src/**", "default.project.json", "wally.toml"]
+
+[dependencies]

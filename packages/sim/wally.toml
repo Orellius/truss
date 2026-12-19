@@ -1,0 +1,16 @@
+[package]
+name = "orellius/truss-sim"
+version = "0.2.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "Rollback-packed State, undoable Effects, and deferred Sim helpers for Roblox Server Authority."
+license = "MPL-2.0"
+exclude = ["**"]
+include = ["src", "src/**", "default.project.json", "wally.toml"]
+
+# Downstream consumers outside this repo require a `.luaurc` `@truss` alias for
+# external tooling (`luau-lsp`, `lune`) and a `.config` ModuleScript returning
+# `{ luau = { aliases = { truss = "@game/..." } } }` inside a replicated ancestor
+# (such as `ReplicatedStorage`) for live Roblox Studio require-by-string. Add
+# `Truss = "orellius/truss@0.1.0"` here when publishing both packages.
+[dependencies]

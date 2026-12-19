@@ -1,0 +1,9 @@
+{
+	"languageMode": "strict",
+	"aliases": {
+		"truss": "./packages/core/src",
+		"truss-test": "./packages/test/src",
+		"truss-sim": "./packages/sim/src",
+		"truss-replay": "./packages/replay/src"
+	}
+}

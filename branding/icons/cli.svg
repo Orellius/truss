@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>truss cli icon</title>
+  <defs>
+    <linearGradient id="iccli-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <radialGradient id="iccli-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iccli-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <clipPath id="iccli-sq">
+      <rect x="114" y="114" width="284" height="284" rx="14"/>
+    </clipPath>
+    <mask id="iccli-frame-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="184" y="184" width="144" height="144" rx="18" fill="#000000"/>
+    </mask>
+    <mask id="iccli-hub-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="234" y="234" width="44" height="44" rx="5" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#iccli-bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#iccli-glow)"/>
+  <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="#1E293B" stroke-width="4"/>
+  <g transform="rotate(-12 256 256)">
+    <g mask="url(#iccli-frame-mask)">
+      <g clip-path="url(#iccli-sq)" stroke="#526D92" stroke-width="26" stroke-linecap="butt">
+        <line x1="114" y1="114" x2="398" y2="398"/>
+        <line x1="398" y1="114" x2="114" y2="398"/>
+      </g>
+      <rect x="114" y="114" width="284" height="284" rx="14" fill="none" stroke="#F1F5F9" stroke-width="34"/>
+    </g>
+    <rect x="200" y="200" width="112" height="112" rx="12" fill="url(#iccli-acc)" mask="url(#iccli-hub-mask)"/>
+  </g>
+</svg>

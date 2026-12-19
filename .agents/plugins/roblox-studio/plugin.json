@@ -1,0 +1,6 @@
+{
+  "name": "roblox-studio",
+  "displayName": "Roblox Studio MCP",
+  "version": "0.1.0",
+  "description": "Workspace-scoped Roblox Studio MCP server for DataModel inspection, Playtest, Output logs, and non-code scene edits."
+}

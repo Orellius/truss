@@ -1,0 +1,11 @@
+[package]
+name = "orellius/truss"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "Lightweight, strict-typed, zero-dependency Roblox Luau framework core."
+license = "MPL-2.0"
+exclude = ["**"]
+include = ["src", "src/**", "default.project.json", "wally.toml"]
+
+[dependencies]

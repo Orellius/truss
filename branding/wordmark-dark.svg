@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 180" width="590" height="180">
+  <title>truss wordmark (dark)</title>
+  <defs>
+    <linearGradient id="wm-dark-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5AA2FF"/>
+      <stop offset="100%" stop-color="#1E60D5"/>
+    </linearGradient>
+    <clipPath id="wm-dark-sq">
+      <rect x="114" y="114" width="284" height="284" rx="14"/>
+    </clipPath>
+    <mask id="wm-dark-frame-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="184" y="184" width="144" height="144" rx="18" fill="#000000"/>
+    </mask>
+    <mask id="wm-dark-hub-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <rect x="234" y="234" width="44" height="44" rx="5" fill="#000000"/>
+    </mask>
+  </defs>
+  <g transform="translate(20 18) scale(0.28125)">
+    
+  <g transform="rotate(-12 256 256)">
+    <g mask="url(#wm-dark-frame-mask)">
+      <g clip-path="url(#wm-dark-sq)" stroke="#526D92" stroke-width="26" stroke-linecap="butt">
+        <line x1="114" y1="114" x2="398" y2="398"/>
+        <line x1="398" y1="114" x2="114" y2="398"/>
+      </g>
+      <rect x="114" y="114" width="284" height="284" rx="14" fill="none" stroke="#F1F5F9" stroke-width="34"/>
+    </g>
+    <rect x="200" y="200" width="112" height="112" rx="12" fill="url(#wm-dark-acc)" mask="url(#wm-dark-hub-mask)"/>
+  </g>
+  </g>
+  <g transform="translate(182 28) scale(1.04)">
+    
+    <g fill="none" stroke="#F1F5F9" stroke-width="18.5" stroke-linecap="butt" stroke-linejoin="round">
+      <path d="M 22 4 V 84 C 22 96 29 102 42 102 H 48"/>
+      <line x1="2" y1="36" x2="47" y2="36"/>
+      <line x1="72" y1="27" x2="72" y2="111"/>
+      <path d="M 72 58 C 72 42 82 35 98 35 H 107"/>
+      <path d="M 132 27 V 76 C 132 94 143 103 158 103 C 173 103 184 94 184 76 V 27"/>
+      <line x1="184" y1="74" x2="184" y2="111"/>
+      <path d="M 260 49 C 258 38 248 33 235 33 C 221 33 212 40 212 50 C 212 60 221 64 237 67 C 254 70 264 75 264 86 C 264 98 253 105 237 105 C 221 105 211 98 209 86"/>
+      <path d="M 336 49 C 334 38 324 33 311 33 C 297 33 288 40 288 50 C 288 60 297 64 313 67 C 330 70 340 75 340 86 C 340 98 329 105 313 105 C 297 105 287 98 285 86"/>
+    </g>
+  </g>
+</svg>
